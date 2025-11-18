@@ -1,0 +1,126 @@
+/* Here is the complete CSS code for the entire "Products" page, including the different pet sections, the product grid, and the styling for each product card.
+
+You can save this code in your `style.css` file. It will work perfectly with the HTML code I gave you in the last response.
+
+-----
+
+```css */
+/* --- Root Variables --- */
+:root {
+    --primary-color: #ff9900;
+    --background-dark: #1a1a1a;
+    --card-background: #212121;
+    --text-light: #fff;
+    --text-muted: #ccc;
+    --black: #1e1e1f;
+    --box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    --hover-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* --- Products Section Styles --- */
+.products-section {
+    background-color: var(--background-dark);
+    padding: 60px 20px;
+    text-align: center;
+    color: var(--text-light);
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* --- Pet Category Sections --- */
+.pet-category-section {
+    padding: 60px 20px;
+    background-color: var(--background-dark);
+}
+
+.category-title {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    color: blueviolet;
+    margin-bottom: 40px;
+}
+
+/* --- Product Grid Layout --- */
+.product-grid {
+    display: grid;
+    /* Changed this line to 4 columns */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Individual Product Card --- */
+.product-card {
+    background-color: var(--card-background);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--box-shadow);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--hover-shadow);
+}
+
+.product-image-container {
+    height: 250px;
+    overflow: hidden;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 20px;
+    text-align: left;
+}
+
+.product-name {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 10px;
+    color: var(--primary-color);
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--text-light);
+    margin: 0 0 15px;
+}
+
+.product-description {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    min-height: 45px; /* Keeps card height consistent */
+}
+
+/* --- Add to Cart Button --- */
+.add-to-cart-btn {
+    display: block;
+    background-color: var(--primary-color);
+    color: var(--black);
+    text-align: center;
+    padding: 12px 15px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 20px;
+    transition: background-color 0.3s ease;
+}
+
+.add-to-cart-btn:hover {
+    background-color: #e68a00;
+}
